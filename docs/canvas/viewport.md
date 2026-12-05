@@ -174,8 +174,8 @@ class FlowEditor extends Component
 | Method | Description |
 |--------|-------------|
 | `$this->flowFitView()` | Fit all nodes in viewport |
-| `$this->flowZoomIn()` | Zoom in one step |
-| `$this->flowZoomOut()` | Zoom out one step |
+| `$this->flowZoomIn()` | Zoom in one step, about the centre of the canvas |
+| `$this->flowZoomOut()` | Zoom out one step, about the centre of the canvas |
 | `$this->flowSetCenter(float $x, float $y, ?float $zoom)` | Pan/zoom to coordinates |
 | `$this->flowPanBy(float $dx, float $dy)` | Pan by offset |
 | `$this->flowSetViewport(array $viewport)` | Set viewport `['x' => 0, 'y' => 0, 'zoom' => 1]` |

@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.2.5-alpha — unreleased
+
+### Fixed — engine updated to AlpineFlow v0.2.5-alpha
+
+The vendored AlpineFlow bundle is updated to [v0.2.5-alpha](https://github.com/getartisanflow/alpineflow/blob/main/CHANGELOG.md), which brings two fixes to WireFlow canvases:
+
+- `flowZoomIn()` / `flowZoomOut()` and the controls panel's +/− buttons zoom about the centre of the canvas, instead of the flow origin, so whatever is in the middle of the view stays there. Thanks to [@ronnorthrip](https://github.com/ronnorthrip) ([getartisanflow/alpineflow#105](https://github.com/getartisanflow/alpineflow/pull/105)).
+- An edge to hidden handles that share a name (a collapsed `<x-flow-schema-node>` table, its condensed view, rows hidden with `x-show`) attaches on the side facing the other end, instead of sometimes leaving from the far side and looping around the node. Thanks to [@ronnorthrip](https://github.com/ronnorthrip) ([getartisanflow/alpineflow#106](https://github.com/getartisanflow/alpineflow/pull/106)).
+
+No PHP or Blade API changes.
+
+### Docs
+
+- The viewport method reference notes that `flowZoomIn()` / `flowZoomOut()` zoom about the centre of the canvas.
+- The bundled `alpineflow-development` Boost skill is resynced from AlpineFlow (it gains the Translations section from v0.2.4-alpha).
+
 ## v0.2.4-alpha — 2026-10-15
 
 ### Added — translations for canvases and workflow components
