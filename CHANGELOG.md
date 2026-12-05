@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.2.5-alpha — unreleased
+## v0.2.5-alpha — 2026-12-05
 
 ### Fixed — engine updated to AlpineFlow v0.2.5-alpha
 
